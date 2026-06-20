@@ -1,0 +1,27 @@
+# 书籍扫描图像智能处理工具依赖列表
+
+# GUI框架
+PyQt6>=6.4.0
+
+# 图像处理
+opencv-python>=4.6.0.66
+Pillow>=9.3.0
+scikit-image>=0.19.0
+numpy>=1.23.0
+
+# 网络请求（用于OCR API调用）
+requests>=2.28.0
+
+# 进度条
+tqdm>=4.64.0
+
+# 日志
+loguru>=0.6.0
+
+# 配置管理
+pyyaml>=6.0
+
+# 开发工具
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0

@@ -1,0 +1,63 @@
+{
+  "services": {
+    "baidu": {
+      "name": "百度OCR",
+      "description": "百度云文字识别服务",
+      "api_url": "https://aip.baidubce.com/rpc/2.0/ocr/v1/accurate_basic",
+      "auth_url": "https://aip.baidubce.com/oauth/2.0/token",
+      "params": {
+        "language": {
+          "type": "select",
+          "options": ["CHN_ENG", "ENG", "JAP", "KOR"],
+          "default": "CHN_ENG"
+        },
+        "detect_direction": {
+          "type": "boolean",
+          "default": true
+        },
+        "paragraph": {
+          "type": "boolean",
+          "default": false
+        },
+        "probability": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "tencent": {
+      "name": "腾讯OCR",
+      "description": "腾讯云文字识别服务",
+      "api_url": "https://ocr.tencentcloudapi.com/",
+      "params": {
+        "LanguageType": {
+          "type": "select",
+          "options": ["zh", "en", "jap", "kor"],
+          "default": "zh"
+        },
+        "IsCoordinate": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "aliyun": {
+      "name": "阿里云OCR",
+      "description": "阿里云文字识别服务",
+      "api_url": "https://ocr-api.cn-hangzhou.aliyuncs.com/",
+      "params": {
+        "Lang": {
+          "type": "select",
+          "options": ["zh", "en"],
+          "default": "zh"
+        }
+      }
+    },
+    "custom": {
+      "name": "自定义API",
+      "description": "用户自定义OCR服务接口",
+      "api_url": "",
+      "params": {}
+    }
+  }
+}

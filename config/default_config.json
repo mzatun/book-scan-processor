@@ -1,0 +1,68 @@
+{
+  "ocr": {
+    "service_type": "baidu",
+    "api_url": "https://aip.baidubce.com/rpc/2.0/ocr/v1/accurate_basic",
+    "api_key": "",
+    "api_secret": "",
+    "extra_params": {
+      "language": "CHN_ENG",
+      "detect_direction": "true",
+      "paragraph": "false",
+      "probability": "false"
+    }
+  },
+  "processing": {
+    "page_detection": {
+      "sensitivity": 0.7,
+      "min_area": 1000,
+      "edge_detection": {
+        "low_threshold": 50,
+        "high_threshold": 150
+      }
+    },
+    "geometry_correction": {
+      "angle_threshold": 0.5,
+      "method": "auto",
+      "max_rotation_angle": 45
+    },
+    "image_enhancement": {
+      "upscale_factor": 2,
+      "denoise": {
+        "enabled": true,
+        "method": "gaussian",
+        "strength": 0.5
+      },
+      "sharpen": {
+        "enabled": true,
+        "amount": 1.5,
+        "radius": 1.0
+      },
+      "contrast": {
+        "enabled": true,
+        "method": "clahe",
+        "clip_limit": 2.0
+      },
+      "binarize": {
+        "enabled": false,
+        "method": "otsu"
+      }
+    },
+    "output": {
+      "format": "png",
+      "quality": 95,
+      "naming_pattern": "{original_name}_processed"
+    }
+  },
+  "batch": {
+    "max_concurrent": 4,
+    "retry_count": 3,
+    "retry_delay": 1.0,
+    "skip_on_error": true
+  },
+  "ui": {
+    "language": "zh_CN",
+    "theme": "light",
+    "preview_size": 800,
+    "auto_preview": true
+  }
+}
